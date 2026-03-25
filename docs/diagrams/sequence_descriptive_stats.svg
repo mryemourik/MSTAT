@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="900" fill="#f8fafc"/>
+  <text x="40" y="50" font-family="Arial" font-size="28" font-weight="bold" fill="#0f172a">Diagramme de séquence — Calcul statistiques descriptives</text>
+
+  <g font-family="Arial" font-size="18" fill="#1e293b">
+    <text x="80" y="110">Utilisateur</text>
+    <text x="300" y="110">UI Tkinter</text>
+    <text x="520" y="110">StatsController</text>
+    <text x="760" y="110">DatasetModel</text>
+    <text x="980" y="110">StatsService</text>
+    <text x="1180" y="110">Exporter</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-dasharray="8 6">
+    <line x1="120" y1="130" x2="120" y2="840"/>
+    <line x1="340" y1="130" x2="340" y2="840"/>
+    <line x1="580" y1="130" x2="580" y2="840"/>
+    <line x1="820" y1="130" x2="820" y2="840"/>
+    <line x1="1040" y1="130" x2="1040" y2="840"/>
+    <line x1="1240" y1="130" x2="1240" y2="840"/>
+  </g>
+
+  <g stroke="#0f172a" stroke-width="2" marker-end="url(#arr)" font-family="Arial" font-size="16" fill="#0f172a">
+    <line x1="120" y1="190" x2="340" y2="190"/><text x="150" y="182">Cliquer "Importer"</text>
+    <line x1="340" y1="240" x2="580" y2="240"/><text x="395" y="232">import_dataset(path)</text>
+    <line x1="580" y1="290" x2="820" y2="290"/><text x="650" y="282">load(path)</text>
+    <line x1="820" y1="340" x2="580" y2="340"/><text x="660" y="332">dataset</text>
+    <line x1="580" y1="390" x2="340" y2="390"/><text x="390" y="382">show_preview()</text>
+
+    <line x1="120" y1="470" x2="340" y2="470"/><text x="145" y="462">Cliquer "Calculer"</text>
+    <line x1="340" y1="520" x2="580" y2="520"/><text x="360" y="512">compute_stats(vars, options)</text>
+    <line x1="580" y1="570" x2="820" y2="570"/><text x="610" y="562">select_columns(vars)</text>
+    <line x1="580" y1="620" x2="1040" y2="620"/><text x="715" y="612">compute(dataframe, options)</text>
+    <line x1="1040" y1="670" x2="580" y2="670"/><text x="760" y="662">stats_result</text>
+    <line x1="580" y1="720" x2="340" y2="720"/><text x="385" y="712">show_table_and_chart()</text>
+
+    <line x1="120" y1="790" x2="340" y2="790"/><text x="150" y="782">Cliquer "Exporter"</text>
+    <line x1="340" y1="820" x2="580" y2="820"/><text x="390" y="812">export_results(fmt, path)</text>
+    <line x1="580" y1="850" x2="1240" y2="850"/><text x="810" y="842">export(stats_result, fmt, path)</text>
+  </g>
+</svg>

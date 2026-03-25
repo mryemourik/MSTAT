@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="760" fill="#f8fafc"/>
+  <text x="40" y="50" font-size="28" font-family="Arial" fill="#0f172a" font-weight="bold">Diagramme de cas d'utilisation — Statistiques descriptives</text>
+
+  <circle cx="110" cy="360" r="45" fill="#e2e8f0" stroke="#64748b"/>
+  <line x1="110" y1="405" x2="110" y2="500" stroke="#64748b" stroke-width="3"/>
+  <line x1="65" y1="445" x2="155" y2="445" stroke="#64748b" stroke-width="3"/>
+  <line x1="110" y1="500" x2="70" y2="560" stroke="#64748b" stroke-width="3"/>
+  <line x1="110" y1="500" x2="150" y2="560" stroke="#64748b" stroke-width="3"/>
+  <text x="50" y="600" font-size="24" font-family="Arial" fill="#0f172a">Utilisateur</text>
+
+  <rect x="260" y="110" width="900" height="600" fill="#ffffff" stroke="#94a3b8" stroke-width="2" rx="10"/>
+  <text x="290" y="145" font-size="24" font-family="Arial" fill="#1e293b" font-weight="bold">Module Statistiques Descriptives</text>
+
+  <ellipse cx="460" cy="230" rx="170" ry="38" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="360" y="236" font-size="20" font-family="Arial">Importer base de données</text>
+
+  <ellipse cx="460" cy="330" rx="170" ry="38" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="365" y="336" font-size="20" font-family="Arial">Sélectionner variables</text>
+
+  <ellipse cx="460" cy="430" rx="170" ry="38" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="338" y="436" font-size="20" font-family="Arial">Configurer options de calcul</text>
+
+  <ellipse cx="460" cy="530" rx="190" ry="38" fill="#bfdbfe" stroke="#2563eb"/>
+  <text x="315" y="536" font-size="20" font-family="Arial">Calculer statistiques descriptives</text>
+
+  <ellipse cx="860" cy="300" rx="180" ry="38" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="730" y="306" font-size="20" font-family="Arial">Afficher résultats (table+graph)</text>
+
+  <ellipse cx="860" cy="420" rx="180" ry="38" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="732" y="426" font-size="20" font-family="Arial">Exporter résultats (CSV/XLSX/JSON)</text>
+
+  <line x1="155" y1="445" x2="290" y2="230" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="155" y1="445" x2="290" y2="330" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="155" y1="445" x2="290" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="155" y1="445" x2="270" y2="530" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="155" y1="445" x2="680" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="155" y1="445" x2="680" y2="420" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="650" y1="530" x2="730" y2="330" stroke="#64748b" stroke-dasharray="8 6" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="660" y="420" font-size="16" font-family="Arial" fill="#475569">include</text>
+
+  <line x1="650" y1="530" x2="730" y2="430" stroke="#64748b" stroke-dasharray="8 6" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="670" y="490" font-size="16" font-family="Arial" fill="#475569">include</text>
+</svg>
